@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "FastReminderNotes",
+  "version": "1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "FastReminderNotes@example.com",
+	  "data_collection_permissions": {
+        "required": ["personalCommunications"]
+    }
+  }},
+  "description": "FastReminderNotes",
+  "icons": {"48": "icons/fastremindernotes_icon.png"},
+  "action": { "default_icon": "icons/fastremindernotes_icon.png", "default_title": "FastReminderNotes", "default_popup": "notes.html"},
+  "permissions": ["storage"],
+  "background": {"scripts": ["background.js"]}
+}

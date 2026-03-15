@@ -1,0 +1,166 @@
+<!-- 
+ Name: FastReminderNotes
+ Version: 1.0
+ Author: P A G O O K
+ -->
+ 
+<style>
+body {
+  background-color: #fffcc7;
+  color: black;
+  margin: 0;
+  padding: 12px 10px 5px 10px;
+  font-family: sans-serif;
+  border-style: solid;
+  border-color: #694831;
+  max-width: 500px;
+  max-height: 550px;
+  min-width: 50px;
+  min-height: 50px;
+}
+
+textarea {
+  display: block;
+  max-width: 500px;
+  max-height: 400px;
+  width: 100%;
+  height: 100%;
+  min-width: 200px;
+  min-height: 60px;
+}
+
+.button_green {
+	position: relative;
+	top: 5px;
+    background-color: #694831;
+    color: #FFFFFF;
+    padding: 5px;
+	width: 99px;
+    border: none;
+    border-radius: 5px;
+	font-weight: 500;
+    letter-spacing: 1.5px;
+    transition: all 0.2s;
+}
+
+.button_green:hover {
+    background-color: #317305;
+}
+
+.button_green:active {
+  outline: 1px solid #51C900;
+  background-color: #317305;
+  transition: background-color 0.8s ease, box-shadow 0.8s ease;
+}
+
+.button_green:focus {
+  background-color: #51C900;
+}
+
+.button_red {
+	position: relative;
+	top: 5px;
+    background-color: #694831;
+    color: #FFFFFF;
+    padding: 5px;
+	width: 99px;
+    border: none;
+    border-radius: 5px;
+	font-weight: 500;
+    letter-spacing: 1.5px;
+    transition: all 0.2s;
+}
+
+.button_red:hover {
+    background-color: #8A0000;
+}
+
+.button_red:focus {
+  background-color: #8A0000;
+}
+
+.button_red:active {
+  outline: 1px solid #BA0000;
+  background-color: #BA0000;
+  transition: background-color 0.8s ease, box-shadow 0.8s ease;
+}
+
+.button_x {
+    background-image: url("icons/bin.png");
+	position: relative;
+	top: 2px;
+	width: 17px;
+    height: 18px;
+	border: none;
+}
+
+.button_x:hover {
+	width: 17px;
+    height: 18px;
+	border: none;
+	animation: shake 0.3s;
+	background-color: transparent;
+    background-image: url("icons/bin.png");
+}
+
+.no-select {
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(8deg); }
+  50% { transform: rotate(0eg); }
+  75% { transform: rotate(-8deg); }
+  100% { transform: rotate(0deg); }
+}
+
+
+textarea:focus {
+  outline: 1px solid #BA0000;
+}
+
+textarea.error:focus {
+  outline: 1px solid #BA0000;
+}
+
+textarea.success:focus {
+  border-color: #28a745; /* Grün */
+}
+
+.txt {
+	display: flex;
+	justify-content: flex-end;
+	align-items: flex-end;
+	font-size: 11px;
+}
+
+</style>
+<script src="background.js"></script>
+<!DOCTYPE html>
+<html>
+<head>
+<title></title>
+</head>
+<body>
+<center>
+<p>
+<label for="text"><b><font color="#331e0f"><p class="no-select">FastReminderNotes</p></font></b></label>
+
+<div style="display: flex; flex-direction: column; align-items: flex-end;">
+<textarea id="eingabe" rows="9" cols="32" placeholder="" style="width: 100%; height: 100%"></textarea>
+<button class="button_x" id="button_x"></button>
+</div>
+
+<button id="button_speichern" onclick="checkSelection()" class="button_green">Save</button>
+
+<button id="button_abbrechen" class="button_red">Cancel</button>
+<br></center>
+<div style="display: flex; justify-content: flex-end; align-items: flex-end; font-size: 11px; position: relative; top: 7px;">
+  <span><p class="no-select">Developed by P A G O O K</p></span>
+</div>
+<script src="notes.js"></script>
+</body>
+</html>
